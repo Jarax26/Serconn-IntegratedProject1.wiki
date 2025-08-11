@@ -251,7 +251,7 @@ SERCONN provides the following core functionalities that directly address the ne
 5. CR05 - Performance: The system SHALL load search results in under 3 seconds with at least 10,000 active provider profiles. 
 
 ## 4. Video
-https://youtu.be/TLza2aUAtNE
+* Presentation video link: https://youtu.be/TLza2aUAtNE
 
 ## 5. Project management
 * Repository: https://github.com/Jarax26/Serconn-IntegratedProject1.git
