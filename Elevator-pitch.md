@@ -1,5 +1,3 @@
-# Elevator pitch
-
 In Medellín, a city of 2.6 million people, many people still rely on word of mouth or outdated directories to find reliable services.
 And on the other hand, there are hundreds of talented people who are unable to connect with clients or turn their skills into a steady source of income.
 
