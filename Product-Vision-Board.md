@@ -1,5 +1,3 @@
-# Product Vision Board
-
 ## Vision
 It is a product for individuals, households, and small businesses in Medellín who have to find reliable and available local help for various tasks, or who are looking to offer their skills to generate income.
 
