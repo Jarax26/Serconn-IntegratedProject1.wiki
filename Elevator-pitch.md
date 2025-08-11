@@ -7,4 +7,4 @@ That's why Mariana Hincapié, Tomás Jaramillo, and Sebastián Rave created **SE
 
 Through verified profiles, a rating system, secure payments, and an intuitive interface, we make searching for or offering a service simple, fast, and reliable.
 
-SERCONN is not just an app. It's a new way to create opportunities and strengthen the collaborative economy in our city.
+**SERCONN** is not just an app. It's a new way to create opportunities and strengthen the collaborative economy in our city.
