@@ -1,5 +1,3 @@
-# Prioritized requirements
-
 1. FR-1: User Registration & Login: WHEN a new user accesses the platform, THEN the system SHALL allow them to create an account and log in.
 
 2. FR-2: Service Category Browsing: WHEN a user accesses the platform, THEN the system SHALL display a list of available service categories.
