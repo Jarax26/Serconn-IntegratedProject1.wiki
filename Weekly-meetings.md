@@ -1,5 +1,3 @@
-# Weekly meetings
-
 ## What have we done?
 
 
