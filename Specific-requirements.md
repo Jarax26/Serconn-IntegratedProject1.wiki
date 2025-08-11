@@ -1,5 +1,3 @@
-# Specific requirements
-
 ## Functions
 
 1. FR01 - Account Registration (Seeker): WHEN a new user with the seeker role accesses the platform, THEN the system SHALL allow them to create an account with a valid email and password, ensuring encrypted credential storage. 
