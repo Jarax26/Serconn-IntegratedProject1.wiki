@@ -43,10 +43,6 @@ Through verified profiles, a rating system, secure payments, and an intuitive in
 
 **SERCONN** is not just an app. It's a new way to create opportunities and strengthen the collaborative economy in our city.
 
-## Requirements
-
-
-
 ## Prioritized requirements
 
 1. FR-1: User Registration & Login: WHEN a new user accesses the platform, THEN the system SHALL allow them to create an account and log in.
