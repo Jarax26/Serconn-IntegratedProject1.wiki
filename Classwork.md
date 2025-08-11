@@ -1,5 +1,7 @@
 # Product Vision Board
 
+<img width="1136" height="556" alt="image" src="https://github.com/user-attachments/assets/23ee41e7-c6f2-4683-b711-66f154712eda" />
+
 ## Vision
 It is a product for individuals, households, and small businesses in Medellín who have to find reliable and available local help for various tasks, or who are looking to offer their skills to generate income.
 
