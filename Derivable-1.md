@@ -17,33 +17,33 @@ This requirements specification defines the technical and functional foundation 
 ## 1.1. Product perspective
 SERCONN is a comprehensive digital platform that addresses the critical gap in Medellín's service marketplace. While many people in the city still rely on outdated word-of-mouth methods or obsolete directories to find reliable services, SERCONN creates a secure, verified ecosystem that connects service seekers with skilled service providers.
 
-### What SERCONN does:
+**What SERCONN does:**
 
 SERCONN facilitates secure connections between individuals, households, and small businesses needing services with qualified providers who can deliver them. The platform operates as a trusted intermediary, ensuring peace of mind, efficiency, and new economic opportunities through verified profiles, integrated scheduling, secure payments, and a comprehensive rating system.
 
-### Our differential advantage:
+**Our differential advantage:**
 
 Unlike traditional directories or informal referral systems, SERCONN offers an integrated system that combines user verification, communication, scheduling, and secure payments within an intuitive, locally focused platform. This comprehensive approach eliminates the uncertainty and risk associated with finding reliable service providers while creating sustainable income opportunities for skilled workers.
 
-### System interfaces:
+**System interfaces:**
 
 * Django web framework serving as the core application server
 * SQLite database for development and lightweight data storage
 * Google Calendar API integration for scheduling management.
 
-### User interfaces:
+**User interfaces:**
 
 * HTML-based responsive web interface optimized for desktop and mobile browsers
 * Django templating system for dynamic content rendering.
 
-### Hardware interfaces:
+**Hardware interfaces:**
 
 * Standard web server hardware running Python/Django environment
 * Compatible with standard desktop computers, laptops, tablets, and smartphones
 * No specialized hardware requirements for end users
 * Server infrastructure capable of handling concurrent database operations
 
-### Software interfaces:
+**Software interfaces:**
 
 * Django ORM interfacing with SQLite database
 * Google Calendar API for appointment and scheduling management
@@ -51,11 +51,11 @@ Unlike traditional directories or informal referral systems, SERCONN offers an i
 * Email service integration for notifications and user verification
 * Python libraries for enhanced functionality (authentication, security, etc.)
 
-### Memory:
+**Memory:**
 
 * SQLite database for efficient data storage and retrieval
 
-### Operations:
+**Operations:**
 
 * Django development server for testing and development phases
 * Production deployment on web hosting infrastructure
@@ -65,7 +65,7 @@ Unlike traditional directories or informal referral systems, SERCONN offers an i
 
 SERCONN provides the following core functionalities that directly address the needs identified in our vision board:
 
-### For Service Seekers:
+**For Service Seekers:**
 
 * Reliable Service Discovery: Search and filter service providers by category, location, and availability
 * Verified Provider Access: Access to authenticated and verified service provider profiles with skills, and pricing information
@@ -73,7 +73,7 @@ SERCONN provides the following core functionalities that directly address the ne
 * Safe Payment Processing: Secure transaction handling with dispute protection
 * Quality Assurance: Access to rating and review system for informed decision-making
 
-### For Service Providers:
+**For Service Providers:**
 
 * Profile Creation and Management: Build comprehensive profiles showcasing skills, experience, portfolio, and availability
 * Client Access: Connect with potential clients seeking their specific services
@@ -81,7 +81,7 @@ SERCONN provides the following core functionalities that directly address the ne
 * Payment Management: Receive payments securely through the platform
 * Reputation Building: Build trust through customer ratings and reviews
 
-### Platform Features:
+**Platform Features:**
 
 * User Verification System: Identity and skill verification for providers, contact verification for seekers
 * Matching Engine: Algorithm to connect appropriate providers with service requests
@@ -91,7 +91,7 @@ SERCONN provides the following core functionalities that directly address the ne
 
 ## 1.3. User characteristics
 
-### Service Seekers:
+**Service Seekers:**
 
 * Demographics: Adults (18+), households, and small business owners in Medellín
 * Technical Expertise: Basic to intermediate computer and smartphone usage
@@ -100,7 +100,7 @@ SERCONN provides the following core functionalities that directly address the ne
 * Characteristics: Time-constrained individuals seeking reliable, verified service providers
 * Needs: Require trustworthy services without the uncertainty of traditional word-of-mouth referrals
 
-### Service Providers:
+**Service Providers:**
 
 * Demographics: Skilled adults (18+) including freelancers, independent contractors, and craftspeople
 * Educational Level: Varied from technical training to professional degrees
