@@ -1,4 +1,4 @@
-# Sprint 1 - deliverable 1
+# Sprint 1
 ## Product Vision Board
 
 <img width="1136" height="556" alt="image" src="https://github.com/user-attachments/assets/23ee41e7-c6f2-4683-b711-66f154712eda" />
@@ -68,4 +68,4 @@ Through verified profiles, a rating system, secure payments, and an intuitive in
 
 10. FR-10: Booking Request Notification: WHEN a seeker sends a booking request, THEN the system SHALL immediately notify the associated provider.
 
-# Sprint 2 - deliverable 2
+# Sprint 2
