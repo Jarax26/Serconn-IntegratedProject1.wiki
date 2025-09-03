@@ -69,3 +69,13 @@ Through verified profiles, a rating system, secure payments, and an intuitive in
 10. FR-10: Booking Request Notification: WHEN a seeker sends a booking request, THEN the system SHALL immediately notify the associated provider.
 
 # Sprint 2
+
+## Project diagrams
+
+### ER diagram
+
+
+### Component diagram
+
+
+### Implementation diagram
