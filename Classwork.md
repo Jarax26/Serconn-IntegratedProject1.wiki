@@ -1,4 +1,5 @@
 # Sprint 1
+
 ## Product Vision Board
 
 <img width="1136" height="556" alt="image" src="https://github.com/user-attachments/assets/23ee41e7-c6f2-4683-b711-66f154712eda" />
@@ -70,12 +71,13 @@ Through verified profiles, a rating system, secure payments, and an intuitive in
 
 # Sprint 2
 
-## Project diagrams
+## Project Diagrams
 
-### ER diagram
+### ER Diagram
+<img width="1690" height="auto" alt="MERE SERCONN-Components differentiation drawio" src="https://github.com/user-attachments/assets/ed9785aa-338f-47f2-9963-75507b70b67a" />
 
+### Component Diagram
+<img width="1690" height="auto" alt="Diagrama de componentes - Serconn" src="https://github.com/user-attachments/assets/97440ada-ff4f-4bda-8ff0-0f252b34df96" />
 
-### Component diagram
-
-
-### Implementation diagram
+### Deployment Diagram
+<img width="1690" height="auto" alt="Diagrama de Despliegue - SERCONN drawio" src="https://github.com/user-attachments/assets/6402e8d3-95e4-4cae-ad2b-3c42559d07f6" />
