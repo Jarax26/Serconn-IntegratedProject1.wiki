@@ -7,12 +7,12 @@
 This diagram visualizes how software components are deployed onto hardware and execution environments. It illustrates the interaction between client devices (PC and mobile) and the Google Cloud Platform (GCP) server. It also details the technologies used on the server, such as Python, Django, and various libraries, as well as the connections to external services like the Google Calendar and Gemini APIs. This is fundamental for understanding the system's infrastructure and how components are distributed across the network.
 
 ## 1.2. Component Diagram 
-<img width="2719" height="1331" alt="Diagrama de componentes - Serconn" src="https://github.com/user-attachments/assets/081b9374-1a72-4efb-be23-833f8c8e5251" />
+<img width="1377" height="auto" alt="Diagrama de componentes - Serconn" src="https://github.com/user-attachments/assets/081b9374-1a72-4efb-be23-833f8c8e5251" />
 
 This model provides a high-level view of the application's architecture, divided into core components: accounts, payments, interactions, and searching. Each component represents a module with specific responsibilities and its input/output interfaces, which define how they interact with each other. This diagram is essential for understanding the system's modularity and the relationships between its functionalities.
 
 ## 1.3. Data Model
-<img width="1690" height="862" alt="MERE SERCONN-Components differentiation drawio" src="https://github.com/user-attachments/assets/9d6d81a8-cfd7-4c09-b92b-6b51e61d5787" />
+<img width="1377" height="auto" alt="MERE SERCONN-Components differentiation drawio" src="https://github.com/user-attachments/assets/9d6d81a8-cfd7-4c09-b92b-6b51e61d5787" />
 
 The ERD details the structure of the project's database. It shows the key tables, such as Users, Services, Provider Details, and Booking, and how they relate to each other through primary and foreign keys. This diagram is crucial, because it defines the organization of information and the referential integrity of the system.
 
