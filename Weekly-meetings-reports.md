@@ -1,5 +1,3 @@
-# Weekly meetings reports
-
 ## Weekly 1
 
 ### Juan Sebastián Rave:
