@@ -1,6 +1,7 @@
 # Weekly meetings reports
 
 ## Weekly 1
+
 ### Juan Sebastián Rave:
 * What I did last week: Throw some ideas and develop an initial brainstorming session to define the core concept of the application.
 * What I am going to do this week: Focus on refining and structuring the product vision by creating the product vision board that will guide the development process.
@@ -17,6 +18,7 @@
 * What obstacles are in the way? Currently, our main obstacle is ensuring the entire team is perfectly aligned on the specific problem we are solving. We need to narrow down our vision to avoid ambiguity as we move into more detailed planning stages.
 
 ## Weekly 2
+
 ### Juan Sebastián Rave:
 * What I did last week: I worked on the construction and refinement of the SERCONN product vision board.
 * What I am going to do this week: Based on the product vision board, I will create three key user stories to understand user needs and begin to derive the functional requirements.
@@ -33,6 +35,7 @@
 * What obstacles are in the way? A potential obstacle is scope creep. As we brainstorm functional requirements, we might be tempted to add too many features. We need to remain disciplined and strictly follow our MoSCoW prioritization to keep the project manageable and focused on core value.
 
 ## Weekly 3
+
 ### Juan Sebastián Rave:
 * What I did last week: Three main user stories were defined for the SERCONN project, capturing the needs of both service seekers and providers.
 * What I am going to do this week: Prioritize the functional requirements derived from the user stories using a prioritization method and adjust these requirements to the deliverable document format.
@@ -49,6 +52,7 @@
 * What obstacles are in the way? Our main obstacle is time management. We need to ensure that all components of Deliverable 1 are completed to a high standard before the deadline, which requires careful coordination and distribution of tasks within the team.
 
 ## Weekly 4
+
 ### Juan Sebastián Rave:
 * What I did last week: I prioritized the functional requirements using the MoSCoW method and adjusted them for the Deliverable 1 document. 
 * What I am going to do this week: I will finalize the documentation for Deliverable 1 (third point), ensuring all content is coherent and complete. In addition, I’m going to refine the elevator pitch and create the initial mockups from the app.
@@ -63,3 +67,12 @@ What obstacles or bottlenecks are in the way? Limited time to integrate all deli
 * What did I do last week? Last week, we finalized the definition and MoSCoW prioritization of our functional requirements and documented everything in the project's wiki. This has given us a clear roadmap for development.
 * What am I going to do this week? This week, we are actively working on completing Deliverable 1 for our first formal review. In parallel, we have also defined the official elevator pitch for Serconn to clearly and concisely communicate its value proposition.
 * What obstacles are in the way? The primary challenge ahead is the upcoming review itself. We need to be fully prepared to present our progress, justify our decisions, and be ready to receive and process constructive feedback that may require us to adjust our plan.
+
+## Weekly 5
+
+### Project review
+
+Nothing to report
+
+## Weekly 6
+
