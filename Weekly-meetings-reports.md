@@ -68,9 +68,9 @@ What obstacles or bottlenecks are in the way? Limited time to integrate all deli
 
 ## Weekly 5
 
-### Project review
+### Project review (Sprint 1)
 
-Nothing to report
+Nothing to report.
 
 ## Weekly 6
 
