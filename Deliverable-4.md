@@ -1478,7 +1478,16 @@ The registration process does not show which role the user is   creating | Add a
 # 4. Repository 
 https://github.com/Jarax26/Serconn-IntegratedProject1
 
-# 5. Project Management - wiki
-https://github.com/Jarax26/Serconn-IntegratedProject1/wiki
+# 5. Project Management
+
+## 5.1. Backlog
+<img width="975" height="453" alt="image" src="https://github.com/user-attachments/assets/04cc87c1-630c-439a-a205-4b2a5e34f7a6" />
+
+## 5.2. Weekly Meetings
+This is developed on GitHub Wiki.
+
+
+## 5.3. Retrospective
+This is developed on GitHub Wiki.
 
 ***
