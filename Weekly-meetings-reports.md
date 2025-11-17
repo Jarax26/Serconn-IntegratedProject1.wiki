@@ -20,7 +20,7 @@
 ### Juan Sebastián Rave:
 * `What I did last week` I worked on the construction and refinement of the SERCONN product vision board.
 * `What I am going to do this week` Based on the product vision board, I will create three key user stories to understand user needs and begin to derive the functional requirements.
-* `Are there any obstacles in the way?` No obstacles have been identified yet. The project definition process is underway.
+* `What obstacles are in the way?` No obstacles have been identified yet. The project definition process is underway.
 
 ### Mariana Hincapié:
 * `What did I do last week?` Completed participation in creating the vision board and defined the project's main users: service seekers and service providers.
@@ -42,7 +42,7 @@
 ### Mariana Hincapié:
 * `What did I do last week?` Wrote additional user stories to complete the set of main functionalities and refined existing user stories based on team feedback.
 * `What am I going to do this week?` Start developing the first deliverable (SRS sections 1 and 2), prepare elements for recording the presentation video and work on structuring the document.
-* `What obstacles or bottlenecks are in the way?` Complexity in translating user stories to specific technical requirements
+* `What obstacles are in the way?` Complexity in translating user stories to specific technical requirements
 
 ### Tomás Jaramillo:
 * `What did I do last week?` Last week, we dedicated our efforts to defining Serconn's functional requirements. We successfully prioritized them using the MoSCoW technique and have officially documented these prioritized requirements in our GitHub repository's wiki for team-wide visibility.
@@ -54,12 +54,12 @@
 ### Juan Sebastián Rave:
 * `What I did last week` I prioritized the functional requirements using the MoSCoW method and adjusted them for the Deliverable 1 document. 
 * `What I am going to do this week` I will finalize the documentation for Deliverable 1 (third point), ensuring all content is coherent and complete. In addition, I’m going to refine the elevator pitch and create the initial mockups from the app.
-* `Are there any obstacles in the way?` The main obstacle encountered was managing and resolving the pending tasks related to Deliverable 1.
+* `What obstacles are in the way?` The main obstacle encountered was managing and resolving the pending tasks related to Deliverable 1.
 
 ### Mariana Hincapié:
 * `What did I do last week?` Completed the full writing of point 1 (Introduction) of the deliverable, developed point 2 (References) with Colombian regulatory framework and academic bibliography, recorded my part of the project presentation video and participated in creating the slides for the first Sprint 1 review
 * `What am I going to do this week?` Finalize document adjustments, prepare the presentation for Sprint 1 presentation and start planning Sprint 2 and subsequent deliverables
-* `What obstacles or bottlenecks are in the way?` Limited time to integrate all deliverable elements while maintaining quality
+* `What obstacles are in the way?` Limited time to integrate all deliverable elements while maintaining quality
 
 ### Tomás Jaramillo:
 * `What did I do last week?` Last week, we finalized the definition and MoSCoW prioritization of our functional requirements and documented everything in the project's wiki. This has given us a clear roadmap for development.
@@ -75,14 +75,16 @@
 ## Weekly 6
 
 ### Juan Sebastián Rave:
-* `What I did last week`
-* `What I am going to do this week`
-* `Are there any obstacles in the way?`
+* `What did I do last week?`  Supported final Deliverable 1 adjustments and consolidated feedback from Sprint 1 review. Updated repo `README `and added initial mockup images.
+
+* `What am I going to do this week?` Start implementing base Django project structure for Sprint 2: scaffold apps (`accounts`, `searching`, `interactions`) and basic workflow.
+
+* `What obstacles are in the way?`Minor repo permission/configuration issues for CI; resolved during the week.
 
 ### Mariana Hincapié:
-* `What did I do last week?`
-* `What am I going to do this week?`
-* `What obstacles or bottlenecks are in the way?`
+* `What did I do last week?` Finalized video recording submissions and helped curate slides for Sprint 1 review.
+* `What am I going to do this week?` Draft user-facing copy (labels/placeholders) and start low-fidelity UI wireframes for service search and registration.
+* `What obstacles are in the way?`Need to align copy with technical constraints (date/time formats).
 
 ### Tomás Jaramillo:
 * `What did I do last week?` Last week, we had the Sprint 1 review and finalized the scope for Sprint 2
@@ -92,14 +94,14 @@
 ## Weekly 7
 
 ### Juan Sebastián Rave:
-* `What I did last week`
-* `What I am going to do this week`
-* `Are there any obstacles in the way?`
+* `What I did last week` Implemented base templates (base.html), static file structure and integrated Tailwind initial config (skeleton).
+* `What I am going to do this week` Add search form UI (`service_search.html)` and wire up basic navigation links; write small user acceptance checks.
+* `What obstacles are in the way?`Need to finalize Tailwind build.
 
 ### Mariana Hincapié:
-* `What did I do last week?`
-* `What am I going to do this week?`
-* `What obstacles or bottlenecks are in the way?`
+* `What did I do last week?` Completed low-fidelity wireframes for search and registration flows.
+* `What am I going to do this week?` Convert wireframes to high-fidelity mockups (Figma/HTML prototypes) and prepare UX test scripts.
+* `What obstacles are in the way?` Waiting for finalized search fields (labels and types) from Juan.
 
 ### Tomás Jaramillo:
 * `What did I do last week?` Last week, I successfully created the `Chat` and `Message` models and implemented the initial views and templates for the user chat feature.
@@ -109,14 +111,14 @@
 ## Weekly 8
 
 ### Juan Sebastián Rave:
-* `What I did last week`
-* `What I am going to do this week`
-* `Are there any obstacles in the way?`
+* `What I did last week` Implemented `service_search.html` basic layout and integrated preliminary Tailwind classes (local).
+* `What I am going to do this week` Help wire Tailwind build scripts (`npm run build`) and add static output.css to for immediate testing.
+* `What obstacles are in the way?` Node version mismatches on one dev machine; resolved by standardizing Node.
 
 ### Mariana Hincapié:
-* `What did I do last week?`
-* `What am I going to do this week?`
-* `What obstacles or bottlenecks are in the way?`
+* `What did I do last week?` Converted wireframes into a first HTML mockup and ran an internal micro-usability check (2 members). Collected notes.
+* `What am I going to do this week?` Iterate mockups addressing early feedback (placeholders, button sizes, labels).
+* `What obstacles are in the way?` Need to coordinate with backend routes for real data binding.
 
 ### Tomás Jaramillo:
 * `What did I do last week?` Last week, I implemented the booking creation flow, including the `booking` model and the necessary views and templates.
@@ -132,14 +134,14 @@
 ## Weekly 10
 
 ### Juan Sebastián Rave:
-* `What I did last week`
-* `What I am going to do this week`
-* `Are there any obstacles in the way?`
+* `What I did last week` Consolidated review feedback and prioritized Sprint 3 tasks (UX/UI improvements, availability filtering, payments research).
+* `What I am going to do this week`Lead UX/UI improvement tasks: audit templates, add helper microcopy, and prepare style guide for Tailwind classes
+* `What obstacles are in the way?`Need agreement on visual tokens (spacing, font sizes).
 
 ### Mariana Hincapié:
-* `What did I do last week?`
-* `What am I going to do this week?`
-* `What obstacles or bottlenecks are in the way?`
+* `What did I do last week?` Assisted in defining Sprint 3 scope and drafted usability test plan for Sprint 3 features.
+* `What am I going to do this week?` Start implementing UI changes (buttons, form spacing) and coordinate usability sessions for end of Sprint 3.
+* `What obstacles are in the way?` Scheduling external testers; arranging time windows.
 
 ### Tomás Jaramillo:
 * `What did I do last week?` Last week, We successfully completed the Sprint 2 review and planned the tasks for Sprint 3, focusing on availability management, availability filtering, and payment processing.
@@ -149,14 +151,14 @@
 ## Weekly 11
 
 ### Juan Sebastián Rave:
-* `What I did last week`
-* `What I am going to do this week`
-* `Are there any obstacles in the way?`
+* `What I did last week`Implemented microcopy in search and registration forms, improved button sizes for mobile, adjusted Tailwind utility classes across base templates
+* `What I am going to do this week`Create previsualization component for provider service creation and coordinate with Tomás to add server-side validations
+* `What obstacles are in the way?` Minor CSS conflicts between pre-built components and Tailwind purge configuration.
 
 ### Mariana Hincapié:
-* `What did I do last week?`
-* `What am I going to do this week?`
-* `What obstacles or bottlenecks are in the way?`
+* `What did I do last week?` Implemented visual adjustments on mockups and prepared the usability test kit (task descriptions, etc).
+* `What am I going to do this week?` Run 3 short usability tests with sample users; collect screenshots and time-on-task data
+* `What obstacles are in the way?` Recruiting testers with availability in the same week
 
 ### Tomás Jaramillo:
 * `What did I do last week?` Last week, I created the `availability` model and implemented the interface for providers to add their available time slots.
@@ -166,16 +168,78 @@
 ## Weekly 12
 
 ### Juan Sebastián Rave:
-* `What I did last week`
-* `What I am going to do this week`
-* `Are there any obstacles in the way?`
+* `What I did last week` Finalized preview UI for service creation; added client-side validation stubs and documented acceptance criteria for Sprint 3 user stories
+* `What I am going to do this week` Assist on final UX polish and prepare slides/demonstration for Sprint 3 review (week 13). Also coordinate payments research tasks
+* `What obstacles are in the way?` Payments research requires external API access and time for security review
 
 ### Mariana Hincapié:
-* `What did I do last week?`
-* `What am I going to do this week?`
-* `What obstacles or bottlenecks are in the way?`
+* `What did I do last week?` Ran 3 usability tests; collated findings (date/time filter confusion, small touch targets, need for role label in registration).
+* `What am I going to do this week?` Work on fixes from tests (placeholders, “No results” message, show role label on registration) and prepare demonstration script for Sprint 3.
+* `What obstacles are in the way?` Some UI fixes require backend adjustments (e.g., role display logic).
 
 ### Tomás Jaramillo:
 * `What did I do last week?` Last week, I finalized the availability management module by adding the delete functionality. I also integrated the necessary filter fields into the service search UI.
 * `What am I going to do this week?` This week, I am going to implement the backend filtering logic for the availability filter in the `service_search_view`. This logic will process the start and end date/time from the search query and filter the list of providers to show only those whose availability in the `availability` model overlaps with the requested time range. Thoroughly test the filter to ensure it accurately handles various time-based scenarios.
 * `What obstacles are in the way?` The database query for filtering by time range can be complex. I need to be careful to ensure that providers with availability that fully contains the requested period are correctly identified and returned in the search results.
+
+## Weekly 13
+
+### Project review (Sprint 3)
+
+`Nothing to report.`
+
+## Weekly 14
+
+### Juan Sebastián Rave:
+* `What I did last week` Completed UX/UI polish tasks: finalized helper texts, added “No results” UI, improved mobile touch areas. Prepared demo slides.
+* `What I am going to do this week` Present Sprint 3 demo (week 13). Post-review, start addressing review feedback and prepare handoff for Sprint 4 (deployment + face-recognition).
+* `What obstacles are in the way?` None critical; time pressure to prepare polished demo.
+
+### Mariana Hincapié:
+* `What did I do last week?` Implemented usability fixes from tests, added visible role label in registration. Finalized Sprint 3 presentation content.
+* `What am I going to do this week?` Present Sprint 3 demo and record lessons learned. Then assist in `payment-module` research summary and recommendations.
+* `What obstacles are in the way?` None critical.
+
+### Tomás Jaramillo:
+* `What did I do last week?` Conducted payments research: reviewed two payment gateway APIs, implemented a minimal PoC integration attempt (sandbox) and evaluated security & compliance implications. Also merged `availability `& `search `fixes.
+* `What am I going to do this week?` Present Sprint 3 demo. After review, prepare Sprint 4 plan for deployment and face-recognition model validation.
+* `What obstacles are in the way?` Payments PoC was unsuccessful — reasons: sandbox account limitations, complexity of PCI-related flow, and time constraints. Recommendation: postpone full payments integration to post-course / use third-party hosted checkout for MVP.
+
+## Weekly 15
+
+### Juan Sebastián Rave:
+* `What I did last week` Post-review actions: addressed Sprint 3 feedback, merged minor fixes. Prepared deployment requirements.
+* `What I am going to do this week` Lead deployment work: Configure static files serving, and set up Tailwind production build (npm run build ). Add info about run the project in README.md.
+* `What obstacles are in the way?`Incorrectly build static assets and Node build step run unsatisfactory.
+
+### Mariana Hincapié:
+* `What did I do last week?` Finalized post-review UX fixes and created final UI assets (icons, optimized images).
+* `What am I going to do this week?` Support deployment by verifying UI on deployed staging, test responsive behavior, and validate compiled Tailwind CSS is loading.
+* `What obstacles are in the way?` Need to ensure privacy/consent copy satisfies ethical guidelines.
+
+### Tomás Jaramillo:
+* `What did I do last week?` Gathered requirements for face-recognition module and selected candidate libraries (face_recognition Python wrapper, OpenCV DNN, and lightweight alternatives). Prepared prototype environment and test dataset (consent-based).
+* `What am I going to do this week?` Integrate face-recognition validation endpoint into registration flow (server-side): receive uploaded image, run face detection, compute embedding and store reference (encrypted). Start basic tests with the test dataset.
+* `What obstacles are in the way?` Data privacy requirements and model compute needs—decided to keep inference synchronous but lightweight; may need to offload heavy tasks.
+
+## Weekly 16
+
+### Juan Sebastián Rave:
+* `What I did last week` Run final end-to-end acceptance tests (registration → face-validation → booking flow), fix any blocking issues, and prepare demo notes for Sprint 4 review.
+* `What I am going to do this week` Use AWS EC2 for deployment, validating that all files and settings are uploaded correctly and link public IP to a purchased domain.
+* `What obstacles are in the way?` Debugging static file paths and ensuring STATIC_ROOT is correctly served by the container
+
+### Mariana Hincapié:
+* `What did I do last week?` Executed UX acceptance tests on the deployed staging environment; validated role label on registration, “No results” messages, and mobile touch targets. Compiled test evidence for review.
+* `What am I going to do this week?` Run final user acceptance with 3 testers on staging focusing on registration with face-photo; capture feedback and prepare the UX summary for Sprint 4 review.
+* `What obstacles are in the way?` Testers' device camera behavior (some browsers restrict image upload flow).
+
+### Tomás Jaramillo:
+* `What did I do last week?` Tuned face-recognition thresholds, added server-side rate limiting for the face endpoint. Completed unit/integration tests for the validation flow.
+* `What am I going to do this week?` Finalize monitoring/logging for face-recognition calls, prepare privacy and data retention notes, and create demo script showing success/failure flows for Sprint 4 review.
+* `What obstacles are in the way?` Privacy concerns require documenting deletion/retention policy; will add a short policy document to repo.
+
+## Weekly 17
+### Project review (Sprint 4)
+
+`Nothing to report.`
