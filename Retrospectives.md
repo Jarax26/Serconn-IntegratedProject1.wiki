@@ -25,3 +25,31 @@
 > What should we stop doing (process problems and bottlenecks)?
 
 * We must stop postponing important discussions and the start of tasks. Complications in communication and inefficient task development sometimes cause bottlenecks. Addressing these problems proactively is vital to maintaining an optimal workflow and avoiding delays. We should avoid starting to code without having defined the logic and format beforehand. Poor coding practices, such as a lack of standardization, make teamwork and the integration of functionalities difficult. Prior to planning allows us to work more cohesively and efficiently.
+
+# Retrospective 3
+
+> What should we continue to do (best practices)?
+
+* Continue the cycle of iterative improvement for each functionality. The team’s habit of polishing features after initial implementation—fixing UI rough edges, tightening validation, and refining acceptance criteria—has noticeably raised product quality and reduced rework during later sprints. Keep running short usability checks after each minor release and acting on the feedback: it shortens the feedback loop and prevents small issues from becoming large UX debts. Maintain the practice of demoing increments in the sprint review so everyone sees the same behavior and can give targeted feedback.
+
+> What should we start doing (process improvements)?
+
+* Start documenting every new element added to the codebase and product surface immediately and in a standard place (wiki, docs/ folder, changelog). Each pull request should include a short “what I added” + “how to test it” note. For technically ambiguous or risky features (for example, payments), begin investing time in structured pre-implementation research: short spike tasks that produce a one-page feasibility note with API options, security considerations, and estimated effort. That note must be reviewed by at least one other developer before any implementation begins. This will reduce wasted time on dead-end PoCs and make decision-making transparent.
+
+> What should we stop doing (process problems and bottlenecks)?
+
+* Stop making code changes in isolation without informing the team or opening a pull request. Unshared work creates integration surprises, duplicated effort and hidden merge conflicts. From now on, every change that affects shared modules must be pushed to a feature branch and at minimum documented in the sprint board; urgent fixes still require a brief message on the team channel. Also stop postponing documentation until “later” — that later never comes, and the cost of retroactive documentation is far higher than a 10–15 minute note at commit time.
+
+# Retrospective 4
+
+> What should we continue to do (best practices)? 
+
+* Continue with the rigorous QA and acceptance checks introduced during the last sprints: the end-to-end acceptance checklist for each release, and the habit of running UX acceptance on the staging environment. Keep the policy of demoing real flows (registration → booking → confirmation) in the sprint review; those demos surface integration problems early. Maintain the team’s open communication style and willingness to propose fixes rather than blame — it’s the cultural glue that kept the project moving through technical blockers.
+
+> What should we start doing (process improvements)?
+
+* Start formalizing code quality and security practices: require at least one code review for every pull request, enforce a small set of linting rules, and add basic unit tests for critical modules (availability filtering, booking lifecycle, authentication and the face-recognition validation). Establish a lightweight security checklist for features that touch user data (face images, payments) — privacy/consent language, storage encryption, retention policy and minimal access controls — and make sign-off from a designated team member mandatory before deployment. Introduce a bi-weekly refinement session where the team grooms the backlog, splits large items into testable tasks, and estimates effort; this will reduce last-minute scope creep.
+
+> What should we stop doing (process problems and bottlenecks)?
+
+* Stop accepting ad-hoc hacks to reach the demo at the expense of maintainability. Quick-and-dirty fixes increase technical debt and slow down future development. Stop delaying integration testing until the end of the sprint; instead, integrate continuously and address merge conflicts as they appear. Finally, stop treating privacy and compliance as post-release concerns. For features that handle sensitive data (face recognition, payments), require explicit documentation of how data is collected, processed, stored, and deleted before the feature goes live.
